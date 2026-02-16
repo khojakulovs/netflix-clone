@@ -1,0 +1,34 @@
+.player {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.player img {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 40px;
+  cursor: pointer;
+}
+
+.player iframe {
+  border-radius: 10px;
+  border: none;
+  object-fit: cover;
+}
+
+.play-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+}
+
+@media (max-width: 500px) {
+  .play-info {
+    display: none;
+  }
+}
